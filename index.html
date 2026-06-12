@@ -1,190 +1,209 @@
 <!DOCTYPE html>
 <html lang="de">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dorfgemeinschaft Schwoitsch e.V.</title>
-<style>
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    color: #333;
-}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dorfgemeinschaft Schwoitsch e.V.</title>
+    <link rel="icon" type="image/png" href="images/logo.jpg">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
 
-/* Header */
-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 15px 40px;
-    background: #fff;
-    border-bottom: 1px solid #ddd;
-}
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background: #fff;
+            border-bottom: 1px solid #ddd;
+        }
 
-nav a {
-    margin: 0 10px;
-    text-decoration: none;
-    color: #333;
-}
 
-.btn {
-    background: #4c7c2c;
-    color: #fff;
-    padding: 10px 15px;
-    border-radius: 5px;
-    text-decoration: none;
-}
+        nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #333;
+        }
 
-/* Hero */
-.hero {
-    background: url('images/head.jpg') center/cover no-repeat;
-    color: white;
-    padding: 100px 40px;
-}
+        .btn {
+            background: #4c7c2c;
+            color: #fff;
+            padding: 10px 15px;
+            border-radius: 5px;
+            text-decoration: none;
+        }
 
-.hero h1 {
-    font-size: 48px;
-}
+        /* Hero */
+        .hero {
+            background: url('images/head.jpg') center/cover no-repeat;
+            color: white;
+            padding: 100px 40px;
+        }
 
-.hero p {
-    max-width: 500px;
-}
+        .hero h1 {
+            font-size: 48px;
+            text-shadow:
+                -2px -2px 0 #000,
+                2px -2px 0 #000,
+                -2px 2px 0 #000,
+                2px 2px 0 #000;
+        }
 
-.hero .buttons a {
-    margin-right: 10px;
-}
+        .hero p {
+            max-width: 500px;
+            text-shadow:
+                -1px -1px 0 #000,
+                1px -1px 0 #000,
+                -1px 1px 0 #000,
+                1px 1px 0 #000;
+        }
 
-/* Features */
-.features {
-    display: flex;
-    justify-content: space-around;
-    padding: 40px;
-    background: #f4f4f4;
-}
+        .hero .buttons a {
+            margin-right: 10px;
+        }
 
-.feature {
-    width: 22%;
-    text-align: center;
-}
+        /* Features */
+        .features {
+            display: flex;
+            justify-content: space-around;
+            padding: 40px;
+            background: #f4f4f4;
+        }
 
-/* Content */
-.container {
-    display: flex;
-    padding: 40px;
-    gap: 30px;
-}
+        .feature {
+            width: 22%;
+            text-align: center;
+        }
 
-.news, .events {
-    flex: 1;
-}
+        /* Content */
+        .container {
+            display: flex;
+            padding: 40px;
+            gap: 30px;
+        }
 
-.card {
-    background: #fff;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    overflow: hidden;
-    margin-bottom: 20px;
-}
+        .news,
+        .events {
+            flex: 1;
+        }
 
-.card img {
-    width: 100%;
-}
+        .card {
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
 
-.card-content {
-    padding: 15px;
-}
+        .card img {
+            width: 100%;
+        }
 
-.event {
-    background: #f9f9f9;
-    padding: 15px;
-    margin-bottom: 10px;
-    border-radius: 5px;
-}
-</style>
+        .card-content {
+            padding: 15px;
+        }
+
+        .event {
+            background: #f9f9f9;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+    </style>
 </head>
+
 <body>
 
-<header>
-    <h2>Dorfgemeinschaft Schwoitsch e.V.</h2>
-    <nav>
-        <a href="#">Startseite</a>
-        <a href="#">Über uns</a>
-        <a href="#">Unsere Ziele</a>
-        <a href="#">Aktionen</a>
-        <a href="#">Termine</a>
-        <a href="#">News</a>
-        <a href="#">Kontakt</a>
-    </nav>
-    <a href="#" class="btn">Mitglied werden</a>
-</header>
+    <header>
+        <link rel="icon" type="image/png" href="images/logo.jpg">
+        <img src="images/logo.jpg" alt="vereinslogo" width="100">
+        <h2>Dorfgemeinschaft Schwoitsch e.V.</h2>
+        <nav>
+            <a href="#">Startseite</a>
+            <a href="#">Über uns</a>
+            <a href="#">Unsere Ziele</a>
+            <a href="#">Aktionen</a>
+            <a href="#">Termine</a>
+            <a href="#">News</a>
+            <a href="#">Kontakt</a>
+        </nav>
+        <a href="#" class="btn">Mitglied werden</a>
+    </header>
 
-<section class="hero">
-    <h1>Gemeinsam für unser Dorf</h1>
-    <p>Wir setzen uns für den Erhalt und die Pflege unseres Dorfes ein und schaffen Gemeinschaft durch Aktionen und Veranstaltungen.</p>
-    <div class="buttons">
-        <a href="#" class="btn">Mehr über uns</a>
-        <a href="#" class="btn" style="background:#fff;color:#333;">Unsere nächsten Termine</a>
-    </div>
-</section>
+    <section class="hero">
+        <h1>Gemeinsam für unser Dorf</h1>
+        <p>Wir setzen uns für den Erhalt und die Pflege unseres Dorfes ein und schaffen Gemeinschaft durch Aktionen und
+            Veranstaltungen.</p>
+        <div class="buttons">
+            <a href="#" class="btn">Mehr über uns</a>
+            <a href="#" class="btn" style="background:#fff;color:#333;">Unsere nächsten Termine</a>
+        </div>
+    </section>
 
-<section class="features">
-    <div class="feature">
-        <h3>Gemeinschaft stärken</h3>
-        <p>Wir bringen Jung und Alt zusammen.</p>
-    </div>
-    <div class="feature">
-        <h3>Dorf erhalten & pflegen</h3>
-        <p>Durch Aktionen bleibt unser Dorf schön.</p>
-    </div>
-    <div class="feature">
-        <h3>Veranstaltungen</h3>
-        <p>Wir organisieren Feste und Events.</p>
-    </div>
-    <div class="feature">
-        <h3>Für alle da</h3>
-        <p>Jeder kann sich einbringen.</p>
-    </div>
-</section>
+    <section class="features">
+        <div class="feature">
+            <h3>Gemeinschaft stärken</h3>
+            <p>Wir bringen Jung und Alt zusammen.</p>
+        </div>
+        <div class="feature">
+            <h3>Dorf erhalten & pflegen</h3>
+            <p>Durch Aktionen bleibt unser Dorf schön.</p>
+        </div>
+        <div class="feature">
+            <h3>Veranstaltungen</h3>
+            <p>Wir organisieren Feste und Events.</p>
+        </div>
+        <div class="feature">
+            <h3>Für alle da</h3>
+            <p>Jeder kann sich einbringen.</p>
+        </div>
+    </section>
 
-<section class="container">
-    <div class="news">
-        <h2>Aktuelles</h2>
+    <section class="container">
+        <div class="news">
+            <h2>Aktuelles</h2>
 
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70">
-            <div class="card-content">
-                <h4>Frühjahrsputz war ein voller Erfolg!</h4>
-                <p>Viele Helfer haben unser Dorf verschönert.</p>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70">
+                <div class="card-content">
+                    <h4>Frühjahrsputz war ein voller Erfolg!</h4>
+                    <p>Viele Helfer haben unser Dorf verschönert.</p>
+                </div>
             </div>
-        </div>
 
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d">
-            <div class="card-content">
-                <h4>Dorfabend</h4>
-                <p>Ein gemütlicher Abend im Gemeinschaftshaus.</p>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d">
+                <div class="card-content">
+                    <h4>Dorfabend</h4>
+                    <p>Ein gemütlicher Abend im Gemeinschaftshaus.</p>
+                </div>
             </div>
+
         </div>
 
-    </div>
+        <div class="events">
+            <h2>Nächste Termine</h2>
 
-    <div class="events">
-        <h2>Nächste Termine</h2>
+            <div class="event">
+                <strong>04. Mai</strong> - Frühjahrsputz
+            </div>
 
-        <div class="event">
-            <strong>04. Mai</strong> - Frühjahrsputz
+            <div class="event">
+                <strong>30. Mai</strong> - Dorfabend
+            </div>
+
+            <div class="event">
+                <strong>15. Juni</strong> - Sommerfest
+            </div>
+
         </div>
-
-        <div class="event">
-            <strong>30. Mai</strong> - Dorfabend
-        </div>
-
-        <div class="event">
-            <strong>15. Juni</strong> - Sommerfest
-        </div>
-
-    </div>
-</section>
+    </section>
 
 </body>
+
 </html>
