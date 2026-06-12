@@ -81,12 +81,13 @@
         .feature {
             width: 22%;
             text-align: center;
-            border: 1px solid #333333; /* Definiert Stärke, Art und Farbe des Rahmens */
-            border-radius: 15px; /* Bestimmt den Radius der Ecken */
+            border: 1px solid #333333;
+            /* Definiert Stärke, Art und Farbe des Rahmens */
+            border-radius: 15px;
+            /* Bestimmt den Radius der Ecken */
             background: #b7d5ac;
         }
 
-        /* Content */
         .container {
             display: flex;
             padding: 40px;
@@ -114,11 +115,85 @@
             padding: 15px;
         }
 
-        .event {
-            background: #f9f9f9;
-            padding: 15px;
-            margin-bottom: 10px;
-            border-radius: 5px;
+        .naechste-termine-box {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            /* Abgerundete Ecken */
+            padding: 16px;
+            max-width: 400px;
+            font-family: system-ui, -apple-system, sans-serif;
+        }
+
+        /* Eine einzelne Termin-Zeile */
+        .termin-zeile {
+            display: flex;
+            align-items: center;
+            padding: 8px 0;
+            border-bottom: 1px solid #edf2f7;
+            font-size: 14px;
+        }
+
+        .kalender-box {
+            display: flex;
+            flex-direction: column;
+            /* Stapelt Inhalt untereinander */
+            align-items: center;
+            /* Zentriert Inhalt horizontal */
+            justify-content: center;
+            /* Zentriert Inhalt vertikal */
+
+            width: 120px;
+            /* Breite der Box */
+            height: 120px;
+            /* Höhe der Box */
+            background-color: #ffffff;
+            /* Weißer Hintergrund */
+            border-radius: 15px;
+            /* Abgerundete Ecken */
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            border: 1px solid #eee;
+            /* Feiner Rahmen */
+
+            font-family: Arial, sans-serif;
+        }
+
+        .monat {
+            font-size: 14px;
+            text-transform: uppercase;
+            /* Schreibt den Monat in Großbuchstaben */
+            color: #888888;
+            /* Graue, unauffällige Farbe */
+            font-weight: bold;
+            letter-spacing: 1px;
+            /* Leicht erhöhter Buchstabenabstand */
+        }
+
+        .tag {
+            font-size: 42px;
+            /* Große Tageszahl */
+            font-weight: bold;
+            color: #222222;
+            /* Dunkle, kräftige Farbe */
+            line-height: 1;
+            /* Verhindert zu großen Abstand nach oben/unten */
+            margin-top: 5px;
+            /* Kleiner Abstand zum Monat */
+        }
+
+        .title {
+            margin-top: 0;
+            margin-bottom: 12px;
+            font-size: 16px;
+            color: #4a5568;
+            font-weight: 600;
+        }
+
+        .data-container {
+            display: flex;
+            /* Aktiviert das flexible Layout */
+            gap: 15px;
+            /* Steuert den Abstand zwischen den Spans (beliebig anpassbar) */
         }
     </style>
 </head>
@@ -205,19 +280,61 @@
         </div>
 
         <div class="events">
-            <h2>Nächste Termine</h2>
+            <h2 class="sektionen-titel">Nächste Termine</h3>
 
-            <div class="event">
-                <strong>04. Mai</strong> - Frühjahrsputz
-            </div>
+                <div class="termin-zeile">
 
-            <div class="event">
-                <strong>30. Mai</strong> - Dorfabend
-            </div>
+                    <div class="kalender-box">
+                        <span class="monat">Oktober</span>
+                        <span class="tag">24</span>
+                    </div>
+                    <div class="info">
+                        <div class="title"> Frühjahrsputz</div>
+                        <div class="date-time">
+                            <i class="fa-solid fa-calendar-day"></i> Samstag, 04. Mai 2024 - 09:00 Uhr
+                        </div>
+                        <div class="place">
+                            <i class="fa-solid fa-location-dot"></i> Dorfgemeinschaftshaus
+                        </div>
+                    </div>
 
-            <div class="event">
-                <strong>15. Juni</strong> - Sommerfest
-            </div>
+                </div>
+
+                <div class="termin-zeile">
+
+                    <div class="kalender-box">
+                        <span class="monat">Oktober</span>
+                        <span class="tag">24</span>
+                    </div>
+                    <div class="info">
+                        <div class="title"> Frühjahrsputz</div>
+                        <div class="date-time">
+                            <i class="fa-solid fa-calendar-day"></i> Samstag, 04. Mai 2024 - 09:00 Uhr
+                        </div>
+                        <div class="place">
+                            <i class="fa-solid fa-location-dot"></i> Dorfgemeinschaftshaus
+                        </div>
+                    </div>
+
+                </div>
+                <div class="termin-zeile">
+
+                    <div class="kalender-box">
+                        <span class="monat">Oktober</span>
+                        <span class="tag">24</span>
+                    </div>
+                    <div class="info">
+                        <div class="title"> Frühjahrsputz</div>
+                        <div class="date-time">
+                            <i class="fa-solid fa-calendar-day"></i> Samstag, 04. Mai 2024 - 09:00 Uhr
+                        </div>
+                        <div class="place">
+                            <i class="fa-solid fa-location-dot"></i> Dorfgemeinschaftshaus
+                        </div>
+                    </div>
+
+                </div>
+
 
         </div>
     </section>
