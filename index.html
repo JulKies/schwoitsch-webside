@@ -16,46 +16,124 @@
             color: #333;
         }
 
+
         /* Header */
+
         header {
             display: flex;
-            justify-content: space-between;
             align-items: center;
+            justify-content: space-between;
             padding: 15px 40px;
-            background: #fff;
-            border-bottom: 1px solid #ddd;
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
         }
 
+        .header-brand {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
 
-        nav a {
-            margin: 0 10px;
-            text-decoration: none;
+        .header-logo {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #e8f5e9;
+        }
+
+        .header-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #1b5e20;
+            margin: 0;
+            line-height: 1.2;
+        }
+
+        .main-nav {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .main-nav a {
             color: #333;
-            font-size: 22px;
-        }
-
-        .btn {
-            background: #4c7c2c;
-            color: #fff;
-            padding: 10px 15px;
-            border-radius: 5px;
             text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            padding: 8px 0;
+            transition: color 0.3s ease;
+            position: relative;
         }
 
-        .mitglied {
-            font-size: 22px;
+        .main-nav a:hover {
+            color: #4caf50;
         }
 
-        a svg {
-            color: #1877F2;
-            /* Facebook-Blau */
-            transition: color 0.2s ease, transform 0.2s ease;
+        .main-nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: #4caf50;
+            transition: width 0.3s ease;
         }
 
-        a:hover svg {
-            color: #145dbf;
+        .main-nav a:hover::after {
+            width: 100%;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .facebook-link {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: #1877f2;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .facebook-link svg {
+            width: 20px;
+            height: 20px;
+            fill: white;
+        }
+
+        .facebook-link:hover {
             transform: scale(1.1);
+            box-shadow: 0 4px 12px rgba(24, 119, 242, 0.4);
         }
+
+        .member-btn {
+            background: linear-gradient(135deg, #66bb6a 0%, #43a047 100%);
+            color: white;
+            text-decoration: none;
+            padding: 12px 28px;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 600;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+        }
+
+        .member-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(76, 175, 80, 0.04);
+        }
+
+
 
         /* Hero */
         .hero-section {
@@ -299,10 +377,13 @@
 <body>
 
     <header>
-        <link rel="icon" type="image/png" href="images/logo.jpg">
-        <img src="images/logo.jpg" alt="vereinslogo" width="100">
-        <h2>Dorfgemeinschaft Schwoitsch e.V.</h2>
-        <nav>
+
+        <div class="header-brand">
+            <img class="header-logo" src="images/logo.jpg" alt="Dorfgemeinschaft Schwoitsch">
+            <h1 class="header-title">Dorfgemeinschaft Schwoitsch e.V.</h1>
+        </div>
+
+        <nav class="main-nav">
             <a href="#">Startseite</a>
             <a href="#">Über uns</a>
             <a href="#">Unsere Ziele</a>
@@ -311,16 +392,21 @@
             <a href="#">News</a>
             <a href="#">Kontakt</a>
         </nav>
-        <a href="https://www.facebook.com/people/Dorfgemeinschaft-Schwoitsch-eV/61558405136704/" class="="
-            facebook-icon" target="_blank" rel="noopener noreferrer">
-            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
-                <path
-                    d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.019 4.388 11.011 10.125 11.927v-8.437H7.078V12.07h3.047V9.413c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953h-1.514c-1.491 0-1.956.925-1.956 1.874v2.264h3.328l-.532 3.493h-2.796V24C19.612 23.084 24 18.092 24 12.073z" />
-            </svg>
 
-        </a>
-        <a href="#" class="btn mitglied">Mitglied werden</a>
+        <div class="header-actions">
+            <a class="facebook-link"
+                href="https://www.facebook.com/people/Dorfgemeinschaft-Schwoitsch-eV/61558405136704/" target="_blank"
+                <!-- rel="noopener noreferrer" -->
 
+
+                <svg viewBox="0 0 24 24" width="24" height="24">
+                    <path fill=""white 
+                        d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.019 4.388 11.011 10.125 11.927v-8.437H7.078V12.07h3.047V9.413c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953h-1.514c-1.491 0-1.956.925-1.956 1.874v2.264h3.328l-.532 3.493h-2.796V24C19.612 23.084 24 18.092 24 12.073z" />
+                </svg>
+
+            </a>
+            <a class="member-btn" href="#" >Mitglied werden</a>
+        </div>
 
     </header>
 
