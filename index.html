@@ -31,6 +31,7 @@
             margin: 0 10px;
             text-decoration: none;
             color: #333;
+            font-size: 22px;
         }
 
         .btn {
@@ -41,34 +42,92 @@
             text-decoration: none;
         }
 
+        .mitglied {
+            font-size: 22px;
+        }
+
+        a svg {
+            color: #1877F2;
+            /* Facebook-Blau */
+            transition: color 0.2s ease, transform 0.2s ease;
+        }
+
+        a:hover svg {
+            color: #145dbf;
+            transform: scale(1.1);
+        }
+
         /* Hero */
-        .hero {
-            background: url('images/head.jpg') center/cover no-repeat;
+        .hero-section {
+            background: url('images/head.jpg');
+            background-size: auto;
             color: white;
-            padding: 100px 40px;
+            padding: 100px 20px;
+            position: relative;
+            background-size: cover;
         }
 
-        .hero h1 {
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-title {
             font-size: 48px;
-            text-shadow:
-                -1px -1px 0 #000,
-                1px -1px 0 #000,
-                -1px 1px 0 #000,
-                1px 1px 0 #000;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7),
+                -1px -1px 2px rgba(0, 0, 0, 0.5);
+            font-weight: bold;
+            letter-spacing: 1px;
         }
 
-        .hero p {
-            max-width: 500px;
-            text-shadow:
-                -1px -1px 0 #000,
-                1px -1px 0 #000,
-                -1px 1px 0 #000,
-                1px 1px 0 #000;
+        .hero-subtitle {
+            max-width: 600px;
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+            font-size: 20px;
+            line-height: 1.5;
         }
 
-        .hero .buttons a {
-            margin-right: 10px;
+        .btn {
+            padding: 12px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.3s ease;
         }
+
+        .btn-primary {
+            background-color: #2e7d32;
+            color: white;
+            border: 2px solid #2e7d32;
+        }
+
+        .btn-primary:hover {
+            background-color: #1b5e20;
+            transform: translateY(-2px);
+        }
+
+        .btn-scondary {
+            background-color: white;
+            color: #333;
+            border: 2px solid white;
+        }
+
+        .btn-scondary:hover {
+            background-color: transparent;
+            color: white;
+        }
+
 
         /* Features */
         .features {
@@ -213,17 +272,33 @@
             <a href="#">News</a>
             <a href="#">Kontakt</a>
         </nav>
-        <a href="#" class="btn">Mitglied werden</a>
+        <a href="https://www.facebook.com/people/Dorfgemeinschaft-Schwoitsch-eV/61558405136704/" class="="
+            facebook-icon" target="_blank" rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                    d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 6.019 4.388 11.011 10.125 11.927v-8.437H7.078V12.07h3.047V9.413c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953h-1.514c-1.491 0-1.956.925-1.956 1.874v2.264h3.328l-.532 3.493h-2.796V24C19.612 23.084 24 18.092 24 12.073z" />
+            </svg>
+
+        </a>
+        <a href="#" class="btn mitglied">Mitglied werden</a>
+
+
     </header>
 
-    <section class="hero">
-        <h1>Gemeinsam für unser Dorf</h1>
-        <p>Wir setzen uns für den Erhalt und die Pflege unseres Dorfes ein und schaffen Gemeinschaft durch Aktionen und
-            Veranstaltungen.</p>
-        <div class="buttons">
-            <a href="#" class="btn">Mehr über uns</a>
-            <a href="#" class="btn" style="background:#fff;color:#333;">Unsere nächsten Termine</a>
+    <section class="hero-section">
+        <div class="hero-overlay"> </div>
+        <div class="hero-content">
+            <h1 class="hero-title">Gemeinsam für unser Dorf</h1>
+            <p class="hero-subtitle">Wir setzen uns für den Erhalt und die Pflege unseres Dorfes ein und schaffen
+                Gemeinschaft durch Aktionen und
+                Veranstaltungen.</p>
+                 <div class="cta-buttons">
+            <a href="#" class="btn btn-primary">Mehr über uns</a>
+            <a href="#" class="btn btn-scondary" style="background:#fff;color:#333;">Unsere nächsten Termine</a>
         </div>
+        </div>
+
+       
     </section>
 
     <section class="features">
